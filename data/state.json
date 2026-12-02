@@ -18,13 +18,13 @@
   "ietf-agent": 0,
   "mcp-spec": 0,
   "metric:npm-mcp-sdk": 0,
-  "metric:pypi-a2a": 1,
-  "metric:pypi-mcp": 1,
+  "metric:pypi-a2a": 0,
+  "metric:pypi-mcp": 0,
   "x402": 0
  },
  "judge_fail_runs": 0,
  "last_digest_month": "2026-12",
- "last_run": "2026-12-01T10:56:42.480024+00:00",
+ "last_run": "2026-12-02T17:28:28.872486+00:00",
  "metric_baseline": {
   "npm-mcp-sdk": 88052475,
   "pypi-a2a": 3445525,
@@ -269,7 +269,9 @@
    "https://aaif.io/blog/exit-0-is-not-success-monitoring-a-fleet-of-long-running-agents",
    "https://aaif.io/blog/where-code-mode-belongs-in-the-mcp-stack",
    "https://aaif.io/blog/thanksgiving-dinner-needs-an-agents-md",
-   "https://aaif.io/blog/project-vend-ten-simulated-years-later"
+   "https://aaif.io/blog/project-vend-ten-simulated-years-later",
+   "https://aaif.io/blog/from-a-direct-mcp-client-to-goose",
+   "https://aaif.io/blog/mcp-events-teaching-agents-to-react"
   ],
   "aaif-tc": [
    "tag:github.com,2008:Grit::Commit/ac08e71a9073be6cf7f8c77bb0ad913893fe6d87",
@@ -924,7 +926,8 @@
    "hn:50627340",
    "hn:50653477",
    "hn:50686688",
-   "hn:50702171"
+   "hn:50702171",
+   "hn:50713581"
   ],
   "hn-mcp": [
    "hn:50379249",
@@ -1007,7 +1010,14 @@
    "ietf:draft-das-agent-effect-path-coverage-00",
    "ietf:draft-das-agent-deferred-effect-admission-00",
    "ietf:draft-das-agent-reasoning-artifact-interchange-00",
-   "ietf:draft-elekulak-agentproto-linked-dialog-00"
+   "ietf:draft-elekulak-agentproto-linked-dialog-00",
+   "ietf:draft-das-ai-safety-infra-agent-tools-00",
+   "ietf:draft-das-agent-network-api-action-authorization-00",
+   "ietf:draft-chandra-agent-sealed-admission-00",
+   "ietf:draft-ding-agentproto-governed-tool-invocation-00",
+   "ietf:draft-das-cross-org-agent-governance-00",
+   "ietf:draft-das-agent-task-migration-recovery-00",
+   "ietf:draft-das-agent-commitment-freeze-integrity-00"
   ],
   "mcp-spec": [
    "tag:github.com,2008:Repository/862570523/2026-07-28",
@@ -1047,8 +1057,8 @@
    "jev_input_tokens": 15100
   },
   "2026-W49": {
-   "jev_calls": 14,
-   "jev_input_tokens": 14314
+   "jev_calls": 20,
+   "jev_input_tokens": 20176
   }
  }
 }
