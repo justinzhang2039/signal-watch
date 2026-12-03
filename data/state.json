@@ -10,7 +10,7 @@
   "ap2": 0,
   "apple-news": 0,
   "apple-releases": 0,
-  "arxiv-agents": 0,
+  "arxiv-agents": 1,
   "goose": 0,
   "hn-agents": 0,
   "hn-mcp": 0,
@@ -24,7 +24,7 @@
  },
  "judge_fail_runs": 0,
  "last_digest_month": "2026-12",
- "last_run": "2026-12-02T17:28:28.872486+00:00",
+ "last_run": "2026-12-03T21:34:15.032545+00:00",
  "metric_baseline": {
   "npm-mcp-sdk": 88052475,
   "pypi-a2a": 3445525,
@@ -65,7 +65,9 @@
    "tag:github.com,2008:Grit::Commit/ca7ab313677a20f510d7296a52cc9b1bbdbd283a",
    "tag:github.com,2008:Grit::Commit/cd2b74d1cca5856cd038ba73e0e09b12896e228d",
    "tag:github.com,2008:Grit::Commit/960271bebbcb9bf6530e03d714031be89683ea64",
-   "tag:github.com,2008:Grit::Commit/c8f3a195d69cb8347cc75f7d6b35e7ed0639ebfd"
+   "tag:github.com,2008:Grit::Commit/c8f3a195d69cb8347cc75f7d6b35e7ed0639ebfd",
+   "tag:github.com,2008:Grit::Commit/d37165b38cc839031d7022a9f7d1684b4392bfa8",
+   "tag:github.com,2008:Grit::Commit/3cbbd3564672e469bcf065aa8ac1d07e9210fb11"
   ],
   "aaif-site": [
    "https://aaif.io/blog/agentic-commerce-needs-a-failure-path",
@@ -271,7 +273,8 @@
    "https://aaif.io/blog/thanksgiving-dinner-needs-an-agents-md",
    "https://aaif.io/blog/project-vend-ten-simulated-years-later",
    "https://aaif.io/blog/from-a-direct-mcp-client-to-goose",
-   "https://aaif.io/blog/mcp-events-teaching-agents-to-react"
+   "https://aaif.io/blog/mcp-events-teaching-agents-to-react",
+   "https://aaif.io/blog/when-to-use-a2a-for-agent-integration"
   ],
   "aaif-tc": [
    "tag:github.com,2008:Grit::Commit/ac08e71a9073be6cf7f8c77bb0ad913893fe6d87",
@@ -500,7 +503,8 @@
    "https://developer.apple.com/news/?id=nx3eotat",
    "https://developer.apple.com/news/?id=oqng0zjk",
    "https://developer.apple.com/news/?id=4o5ie73a",
-   "https://developer.apple.com/news/?id=vb753j92"
+   "https://developer.apple.com/news/?id=vb753j92",
+   "https://developer.apple.com/news/?id=asa-winners-2026"
   ],
   "apple-releases": [
    "https://developer.apple.com/news/releases/?id=11092026a",
@@ -837,7 +841,8 @@
    "https://developer.apple.com/news/releases/release-20260511c/",
    "https://developer.apple.com/news/releases/release-20260511b/",
    "https://developer.apple.com/news/releases/release-20260511a/",
-   "https://developer.apple.com/news/releases/release-20260401c/"
+   "https://developer.apple.com/news/releases/release-20260401c/",
+   "https://developer.apple.com/news/releases/release-20261202a/"
   ],
   "arxiv-agents": [
    "http://arxiv.org/abs/2611.03066v1",
@@ -927,7 +932,8 @@
    "hn:50653477",
    "hn:50686688",
    "hn:50702171",
-   "hn:50713581"
+   "hn:50713581",
+   "hn:50740535"
   ],
   "hn-mcp": [
    "hn:50379249",
@@ -1017,7 +1023,8 @@
    "ietf:draft-ding-agentproto-governed-tool-invocation-00",
    "ietf:draft-das-cross-org-agent-governance-00",
    "ietf:draft-das-agent-task-migration-recovery-00",
-   "ietf:draft-das-agent-commitment-freeze-integrity-00"
+   "ietf:draft-das-agent-commitment-freeze-integrity-00",
+   "ietf:draft-das-agentic-payments-receipt-gate-00"
   ],
   "mcp-spec": [
    "tag:github.com,2008:Repository/862570523/2026-07-28",
@@ -1057,8 +1064,8 @@
    "jev_input_tokens": 15100
   },
   "2026-W49": {
-   "jev_calls": 20,
-   "jev_input_tokens": 20176
+   "jev_calls": 24,
+   "jev_input_tokens": 23653
   }
  }
 }
