@@ -24,7 +24,7 @@
  },
  "judge_fail_runs": 0,
  "last_digest_month": "2026-12",
- "last_run": "2026-12-04T11:03:37.784694+00:00",
+ "last_run": "2026-12-05T03:38:59.638868+00:00",
  "metric_baseline": {
   "npm-mcp-sdk": 88052475,
   "pypi-a2a": 3445525,
@@ -274,7 +274,8 @@
    "https://aaif.io/blog/project-vend-ten-simulated-years-later",
    "https://aaif.io/blog/from-a-direct-mcp-client-to-goose",
    "https://aaif.io/blog/mcp-events-teaching-agents-to-react",
-   "https://aaif.io/blog/when-to-use-a2a-for-agent-integration"
+   "https://aaif.io/blog/when-to-use-a2a-for-agent-integration",
+   "https://aaif.io/blog/guardrails-before-agents-netapp-instaclustr-mcp"
   ],
   "aaif-tc": [
    "tag:github.com,2008:Grit::Commit/ac08e71a9073be6cf7f8c77bb0ad913893fe6d87",
@@ -901,7 +902,8 @@
    "tag:github.com,2008:Repository/846698999/v1.60.2",
    "tag:github.com,2008:Repository/846698999/v1.61.0",
    "tag:github.com,2008:Repository/846698999/v1.61.1",
-   "tag:github.com,2008:Repository/846698999/oi-kit-v0.1.0-alpha.16"
+   "tag:github.com,2008:Repository/846698999/oi-kit-v0.1.0-alpha.16",
+   "tag:github.com,2008:Repository/846698999/v1.62.0"
   ],
   "hn-agents": [
    "hn:50452455",
@@ -1065,8 +1067,8 @@
    "jev_input_tokens": 15100
   },
   "2026-W49": {
-   "jev_calls": 25,
-   "jev_input_tokens": 24715
+   "jev_calls": 26,
+   "jev_input_tokens": 25511
   }
  }
 }
