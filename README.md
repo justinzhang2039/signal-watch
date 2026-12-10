@@ -33,11 +33,13 @@
 2. 仓库 Settings → Secrets and variables → Actions：
    - Secrets 里新建 `TYPESAFE_API_KEY`（Jev 密钥）。
    - 想要备用通道的话，Secrets 里新建 `OPENAI_API_KEY`，再到 Variables 里新建 `OPENAI_MODEL`，填你想用的最便宜的模型名。不设就不启用备用。
-3. Settings → Pages → Source 选 "Deploy from a branch"，分支 `main`，目录 `/docs`。
+3. Settings → Pages → Build and deployment → Source 选 **GitHub Actions**。工作流只将 `docs/` 打包发布，原 RSS URL 不变。
 4. Actions 页 → watch → Run workflow，手动跑第一次。第一次只建基线，不会有警报。
 5. 再运行一次并勾选 `selftest`，它会真实调用一次判定接口来验证密钥，不采集也不写回。
 
-之后每天北京时间 06:17 左右自动运行。订阅地址：
+之后每天北京时间 06:17 左右自动运行。若只想修复发布或验证公开 RSS，手动运行 `watch` 时只勾选 `publish_only`：它不采集、不调用模型，也不写回仓库。`selftest` 是独立的密钥测试，不发布。Actions 日志会分别显示采集写回和 Pages 部署的结果。
+
+订阅地址：
 
 - 警报：`https://<用户名>.github.io/<仓库名>/alerts.xml`
 - 月度摘要：`https://<用户名>.github.io/<仓库名>/digest.xml`
@@ -79,7 +81,7 @@ python tests/test_pipeline.py
 - `aaif-wg-security` 和 `aaif-tc` 两个源的分支名没有实测；如果连续失败，警报 RSS 会报一条故障，把网址里的 `main` 改成实际分支即可。
 - AAIF 官网条目只有网址里的标题，没有正文，模型判定的依据偏少。
 - 中文信息源没有接。
-- 工作流里的 Action 版本（checkout@v4、setup-python@v5）过期后需要手动升级，届时运行会失败并由 GitHub 发邮件提醒。
+- 若公开 RSS 停在旧版本，先检查 Actions 中「发布 GitHub Pages」是否成功，再对比公开 RSS 与仓库 `docs/` 中的 `lastBuildDate`。
 
 ## 目录
 
