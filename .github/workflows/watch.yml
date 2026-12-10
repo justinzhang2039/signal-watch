@@ -9,10 +9,12 @@ on:
         description: "只验证密钥：真实调用一次判定接口，不采集、不写回"
         type: boolean
         default: false
+      publish_only:
+        description: "只发布仓库现有 RSS 和看板，不采集、不调用模型"
+        type: boolean
+        default: false
 
-permissions:
-  contents: write
-  pages: write
+permissions: {}
 
 concurrency:
   group: watch
@@ -20,23 +22,29 @@ concurrency:
 
 jobs:
   run:
+    name: 采集与写回
+    if: ${{ github.ref == 'refs/heads/main' }}
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        if: ${{ !inputs.publish_only }}
         with:
           python-version: "3.12"
-      - run: pip install pyyaml==6.0.2
+      - run: python -m pip install pyyaml==6.0.2
+        if: ${{ !inputs.publish_only }}
       - name: 验证密钥
-        if: ${{ inputs.selftest }}
+        if: ${{ inputs.selftest && !inputs.publish_only }}
         run: python -m watch selftest
         env:
           TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
-      - name: 采集、判定、发布
-        if: ${{ !inputs.selftest }}
+      - name: 采集、判定、生成 RSS
+        if: ${{ !inputs.selftest && !inputs.publish_only }}
         run: python -m watch run
         env:
           TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
@@ -44,16 +52,47 @@ jobs:
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           GITHUB_TOKEN: ${{ github.token }}
       - name: 写回仓库
-        if: ${{ !inputs.selftest }}
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
+        if: ${{ !inputs.selftest && !inputs.publish_only }}
         run: |
           git config user.name "signal-watch"
           git config user.email "signal-watch@users.noreply.github.com"
           git add data docs
-          git diff --cached --quiet || git commit -m "watch: $(date -u +%F)"
-          git push
-          curl --fail --silent --show-error --request POST \
-            --header "Authorization: Bearer $GITHUB_TOKEN" \
-            --header "Accept: application/vnd.github+json" \
-            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/pages/builds"
+          if ! git diff --cached --quiet; then
+            git commit -m "watch: $(date -u +%F)"
+            git push origin HEAD:main
+          fi
+      - name: 验证静态输出
+        if: ${{ !inputs.selftest }}
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+          for name in ("alerts.xml", "digest.xml"):
+              root = ElementTree.parse(Path("docs") / name).getroot()
+              if root.tag != "rss" or root.findtext("channel/lastBuildDate") is None:
+                  raise SystemExit(f"{name}: invalid RSS or missing lastBuildDate")
+          if not Path("docs/index.html").stat().st_size:
+              raise SystemExit("index.html is empty")
+          PY
+      - name: 打包 RSS 和看板
+        if: ${{ !inputs.selftest }}
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+
+  deploy:
+    name: 发布 GitHub Pages
+    if: ${{ !inputs.selftest }}
+    needs: run
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 部署已验证的静态文件
+        id: deployment
+        uses: actions/deploy-pages@v4
