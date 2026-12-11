@@ -24,7 +24,7 @@
  },
  "judge_fail_runs": 0,
  "last_digest_month": "2026-12",
- "last_run": "2026-12-10T10:25:06.538302+00:00",
+ "last_run": "2026-12-11T11:34:55.360038+00:00",
  "metric_baseline": {
   "npm-mcp-sdk": 88052475,
   "pypi-a2a": 3445525,
@@ -278,7 +278,8 @@
    "https://aaif.io/blog/guardrails-before-agents-netapp-instaclustr-mcp",
    "https://aaif.io/blog/six-months-in-the-aaif-agentgateway-s-community-takes-off",
    "https://aaif.io/news/agentic-ai-foundation-announces-first-keynote-speakers-for-agntcon-mcpcon-north-america-2027",
-   "https://aaif.io/blog/aaif-turns-one-the-people-building-the-internet-of-agents"
+   "https://aaif.io/blog/aaif-turns-one-the-people-building-the-internet-of-agents",
+   "https://aaif.io/blog/how-goose-and-tracetoon-turn-agent-traces-into-reviewable-pull-requests"
   ],
   "aaif-tc": [
    "tag:github.com,2008:Grit::Commit/ac08e71a9073be6cf7f8c77bb0ad913893fe6d87",
@@ -857,7 +858,8 @@
    "https://developer.apple.com/news/releases/release-20261207c/",
    "https://developer.apple.com/news/releases/release-20261207b/",
    "https://developer.apple.com/news/releases/release-20261207a/",
-   "https://developer.apple.com/news/releases/release-20261207i/"
+   "https://developer.apple.com/news/releases/release-20261207i/",
+   "https://developer.apple.com/news/releases/release-20261210a/"
   ],
   "arxiv-agents": [
    "http://arxiv.org/abs/2611.03066v1",
@@ -921,7 +923,9 @@
    "tag:github.com,2008:Repository/846698999/v1.61.0",
    "tag:github.com,2008:Repository/846698999/v1.61.1",
    "tag:github.com,2008:Repository/846698999/oi-kit-v0.1.0-alpha.16",
-   "tag:github.com,2008:Repository/846698999/v1.62.0"
+   "tag:github.com,2008:Repository/846698999/v1.62.0",
+   "tag:github.com,2008:Repository/846698999/oi-kit-v0.1.0-alpha.17",
+   "tag:github.com,2008:Repository/846698999/v1.63.0"
   ],
   "hn-agents": [
    "hn:50452455",
@@ -1054,7 +1058,9 @@
    "ietf:draft-zhsp-ainetops-ai-agent-behavior-verification-00",
    "ietf:draft-zheng-a2c-agent-contract-01",
    "ietf:draft-pandey-agent-autonomy-00",
-   "ietf:draft-wright-agent-authority-record-00"
+   "ietf:draft-wright-agent-authority-record-00",
+   "ietf:draft-xiang-agent-security-00",
+   "ietf:draft-kintzele-agentproto-lora-idempotent-mailbox-00"
   ],
   "mcp-spec": [
    "tag:github.com,2008:Repository/862570523/2026-07-28",
@@ -1098,8 +1104,8 @@
    "jev_input_tokens": 25511
   },
   "2026-W50": {
-   "jev_calls": 11,
-   "jev_input_tokens": 9994
+   "jev_calls": 14,
+   "jev_input_tokens": 12826
   }
  }
 }
