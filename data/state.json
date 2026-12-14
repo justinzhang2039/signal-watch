@@ -24,7 +24,7 @@
  },
  "judge_fail_runs": 0,
  "last_digest_month": "2026-12",
- "last_run": "2026-12-13T09:41:23.112562+00:00",
+ "last_run": "2026-12-14T09:59:37.262840+00:00",
  "metric_baseline": {
   "npm-mcp-sdk": 88052475,
   "pypi-a2a": 3445525,
@@ -901,7 +901,8 @@
    "http://arxiv.org/abs/2612.09081v1",
    "http://arxiv.org/abs/2610.15529v3",
    "http://arxiv.org/abs/2612.14229v1",
-   "http://arxiv.org/abs/2612.14101v1"
+   "http://arxiv.org/abs/2612.14101v1",
+   "http://arxiv.org/abs/2610.34564v2"
   ],
   "goose": [
    "tag:github.com,2008:Repository/846698999/v1.59.0",
@@ -963,7 +964,8 @@
    "hn:50774578",
    "hn:50752625",
    "hn:50779419",
-   "hn:50790538"
+   "hn:50790538",
+   "hn:50869724"
   ],
   "hn-mcp": [
    "hn:50379249",
@@ -1066,7 +1068,9 @@
    "ietf:draft-romo-scitt-agentic-commerce-receipts-00",
    "ietf:draft-miao-agent-capability-client-00",
    "ietf:draft-das-agent-goal-hijack-tool-misuse-defense-00",
-   "ietf:draft-garg-agentproto-authorization-freshness-01"
+   "ietf:draft-garg-agentproto-authorization-freshness-01",
+   "ietf:draft-garg-agentproto-authorization-freshness-02",
+   "ietf:draft-kintzele-agentproto-lora-idempotent-mailbox-01"
   ],
   "mcp-spec": [
    "tag:github.com,2008:Repository/862570523/2026-07-28",
@@ -1112,6 +1116,10 @@
   "2026-W50": {
    "jev_calls": 20,
    "jev_input_tokens": 18519
+  },
+  "2026-W51": {
+   "jev_calls": 2,
+   "jev_input_tokens": 2029
   }
  }
 }
