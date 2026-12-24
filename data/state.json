@@ -10,7 +10,7 @@
   "ap2": 0,
   "apple-news": 0,
   "apple-releases": 0,
-  "arxiv-agents": 0,
+  "arxiv-agents": 1,
   "goose": 0,
   "hn-agents": 0,
   "hn-mcp": 0,
@@ -24,7 +24,7 @@
  },
  "judge_fail_runs": 0,
  "last_digest_month": "2026-12",
- "last_run": "2026-12-23T02:21:07.288496+00:00",
+ "last_run": "2026-12-24T02:39:47.992513+00:00",
  "metric_baseline": {
   "npm-mcp-sdk": 88052475,
   "pypi-a2a": 3445525,
@@ -527,7 +527,8 @@
    "https://developer.apple.com/news/migrate-users-with-app-replacement",
    "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
    "https://developer.apple.com/news/?id=35iax50x",
-   "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves"
+   "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+   "https://developer.apple.com/news/age-assurance-frameworks-and-updates"
   ],
   "apple-releases": [
    "https://developer.apple.com/news/releases/?id=11092026a",
@@ -1025,7 +1026,8 @@
    "hn:50996047",
    "hn:50992330",
    "hn:50984249",
-   "hn:50984133"
+   "hn:50984133",
+   "hn:51019266"
   ],
   "hn-mcp": [
    "hn:50379249",
@@ -1151,7 +1153,11 @@
    "ietf:draft-sato-agent-liveness-problem-00",
    "ietf:draft-wang-private-agent-connectivity-00",
    "ietf:draft-gravit-agent-key-compromise-00",
-   "ietf:draft-garg-agentproto-authorization-freshness-03"
+   "ietf:draft-garg-agentproto-authorization-freshness-03",
+   "ietf:draft-zhao-agent-evidence-profile-03",
+   "ietf:draft-zhao-agent-verdict-record-02",
+   "ietf:draft-wang-agent-semantic-data-plane-00",
+   "ietf:draft-chambers-agent-tool-gate-01"
   ],
   "mcp-spec": [
    "tag:github.com,2008:Repository/862570523/2026-07-28",
@@ -1203,8 +1209,8 @@
    "jev_input_tokens": 29588
   },
   "2026-W52": {
-   "jev_calls": 8,
-   "jev_input_tokens": 7211
+   "jev_calls": 10,
+   "jev_input_tokens": 9076
   }
  }
 }
