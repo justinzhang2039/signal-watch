@@ -10,7 +10,7 @@
   "ap2": 0,
   "apple-news": 0,
   "apple-releases": 0,
-  "arxiv-agents": 1,
+  "arxiv-agents": 0,
   "goose": 0,
   "hn-agents": 0,
   "hn-mcp": 0,
@@ -24,7 +24,7 @@
  },
  "judge_fail_runs": 0,
  "last_digest_month": "2026-12",
- "last_run": "2026-12-24T02:39:47.992513+00:00",
+ "last_run": "2026-12-25T02:35:30.745132+00:00",
  "metric_baseline": {
   "npm-mcp-sdk": 88052475,
   "pypi-a2a": 3445525,
@@ -957,7 +957,13 @@
    "http://arxiv.org/abs/2612.25435v1",
    "http://arxiv.org/abs/2611.23844v3",
    "http://arxiv.org/abs/2612.28148v1",
-   "http://arxiv.org/abs/2610.15529v4"
+   "http://arxiv.org/abs/2610.15529v4",
+   "http://arxiv.org/abs/2612.38804v1",
+   "http://arxiv.org/abs/2612.38674v1",
+   "http://arxiv.org/abs/2612.38047v1",
+   "http://arxiv.org/abs/2612.38116v1",
+   "http://arxiv.org/abs/2612.36688v1",
+   "http://arxiv.org/abs/2612.36511v1"
   ],
   "goose": [
    "tag:github.com,2008:Repository/846698999/v1.59.0",
@@ -1027,7 +1033,8 @@
    "hn:50992330",
    "hn:50984249",
    "hn:50984133",
-   "hn:51019266"
+   "hn:51019266",
+   "hn:51028083"
   ],
   "hn-mcp": [
    "hn:50379249",
@@ -1157,7 +1164,9 @@
    "ietf:draft-zhao-agent-evidence-profile-03",
    "ietf:draft-zhao-agent-verdict-record-02",
    "ietf:draft-wang-agent-semantic-data-plane-00",
-   "ietf:draft-chambers-agent-tool-gate-01"
+   "ietf:draft-chambers-agent-tool-gate-01",
+   "ietf:draft-zhao-agent-evidence-profile-04",
+   "ietf:draft-zhao-agent-verdict-record-03"
   ],
   "mcp-spec": [
    "tag:github.com,2008:Repository/862570523/2026-07-28",
@@ -1209,8 +1218,8 @@
    "jev_input_tokens": 29588
   },
   "2026-W52": {
-   "jev_calls": 10,
-   "jev_input_tokens": 9076
+   "jev_calls": 16,
+   "jev_input_tokens": 15231
   }
  }
 }
