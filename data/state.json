@@ -24,7 +24,7 @@
  },
  "judge_fail_runs": 0,
  "last_digest_month": "2026-12",
- "last_run": "2026-12-29T04:13:30.433372+00:00",
+ "last_run": "2026-12-30T02:42:00.923176+00:00",
  "metric_baseline": {
   "npm-mcp-sdk": 88052475,
   "pypi-a2a": 3445525,
@@ -289,7 +289,8 @@
    "https://aaif.io/blog/reduce-token-usage-with-mcp-code-mode",
    "https://aaif.io/blog/james-ward-stopped-writing-code-he-s-still-the-bottleneck",
    "https://aaif.io/blog/evaluating-ans-and-the-trust-index-against-nist-s-ten-agent-identity-tenets",
-   "https://aaif.io/blog/ard-explained-through-gotham"
+   "https://aaif.io/blog/ard-explained-through-gotham",
+   "https://aaif.io/blog/measuring-prompt-caching-savings-in-mcp-applications"
   ],
   "aaif-tc": [
    "tag:github.com,2008:Grit::Commit/ac08e71a9073be6cf7f8c77bb0ad913893fe6d87",
@@ -1176,7 +1177,8 @@
    "ietf:draft-das-ai-agent-mcp-threat-defense-00",
    "ietf:draft-das-agent-security-finality-00",
    "ietf:draft-du-6man-agent-nd-extension-00",
-   "ietf:draft-mithran-gnap-agent-operations-03"
+   "ietf:draft-mithran-gnap-agent-operations-03",
+   "ietf:draft-zhao-agent-evidence-profile-05"
   ],
   "mcp-spec": [
    "tag:github.com,2008:Repository/862570523/2026-07-28",
@@ -1232,8 +1234,8 @@
    "jev_input_tokens": 18598
   },
   "2026-W53": {
-   "jev_calls": 3,
-   "jev_input_tokens": 2467
+   "jev_calls": 4,
+   "jev_input_tokens": 3259
   }
  }
 }
