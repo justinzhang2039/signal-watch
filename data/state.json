@@ -24,7 +24,7 @@
  },
  "judge_fail_runs": 0,
  "last_digest_month": "2027-01",
- "last_run": "2027-01-01T02:44:50.023294+00:00",
+ "last_run": "2027-01-02T02:42:16.187082+00:00",
  "metric_baseline": {
   "npm-mcp-sdk": 88052475,
   "pypi-a2a": 3445525,
@@ -968,7 +968,8 @@
    "http://arxiv.org/abs/2612.38047v1",
    "http://arxiv.org/abs/2612.38116v1",
    "http://arxiv.org/abs/2612.36688v1",
-   "http://arxiv.org/abs/2612.36511v1"
+   "http://arxiv.org/abs/2612.36511v1",
+   "http://arxiv.org/abs/2612.50030v1"
   ],
   "goose": [
    "tag:github.com,2008:Repository/846698999/v1.59.0",
@@ -1184,7 +1185,8 @@
    "ietf:draft-zhao-agent-evidence-profile-05",
    "ietf:draft-sagiri-agent-accepted-accountability-04",
    "ietf:draft-zhao-agent-evidence-profile-06",
-   "ietf:draft-sagiri-agent-accepted-accountability-06"
+   "ietf:draft-sagiri-agent-accepted-accountability-06",
+   "ietf:draft-wick-ai-agent-trajectory-proof-00"
   ],
   "mcp-spec": [
    "tag:github.com,2008:Repository/862570523/2026-07-28",
@@ -1240,8 +1242,8 @@
    "jev_input_tokens": 18598
   },
   "2026-W53": {
-   "jev_calls": 7,
-   "jev_input_tokens": 5969
+   "jev_calls": 9,
+   "jev_input_tokens": 8089
   }
  }
 }
